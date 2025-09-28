@@ -71,9 +71,7 @@ io.on("connection", (socket) => {
         {
           method: "POST",
           headers: {
-            "Content-Type": "application/json",
-            "X-RapidAPI-Host": "judge0-ce.p.rapidapi.com",
-            "X-RapidAPI-Key": "85f00616c3msh55ddd245b20f5a6p1ad610jsn12e47369a45f"
+ 
           },
           body: JSON.stringify({
             source_code: code,
